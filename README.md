@@ -52,3 +52,8 @@ python predict.py compounds.csv predictions.csv
 ```
 
 The output preserves the input rows and adds a `score` column. Sort by descending score to see the highest-ranked compounds first.
+
+
+## Dataset source
+
+The training and test CSV files in `data/` are the original InterDIA dataset splits. The source files are [DIA_trainingset_RDKit_descriptors.csv](https://raw.githubusercontent.com/Huangxiaojie2024/InterDIA/6e92ff327527ec95dafc11c199c2857631dc0eea/DataSet/DIA_trainingset_RDKit_descriptors.csv) and [DIA_testset_RDKit_descriptors.csv](https://raw.githubusercontent.com/Huangxiaojie2024/InterDIA/6e92ff327527ec95dafc11c199c2857631dc0eea/DataSet/DIA_testset_RDKit_descriptors.csv) from the [InterDIA project](https://github.com/Huangxiaojie2024/InterDIA/tree/6e92ff327527ec95dafc11c199c2857631dc0eea/DataSet).
